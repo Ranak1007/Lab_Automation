@@ -47,7 +47,7 @@ def main(folder_path):
     # Если предыдущего состояния ещё нет
     if not STATE_FILE.exists():
         message = (
-            f"Первая проверка. Файлов в папке: "
+            f"Первая проверкА. Файлов в папке: "
             f"{len(current_files)}.\n"
         )
     else:
